@@ -16,13 +16,13 @@ steps:
   outputs:
   - SSH_AUTH_SOCK: SSH_AUTH_SOCK
 - componentType: appcircle_git_clone
-  componentVersion: "1.0.*"
+  componentVersion: "1.1.*"
   stepName: Git Clone
   enabled: true
   onError: $exit
   webUrl: https://github.com/appcircleio/appcircle-git-clone-component
   repoUrl: https://github.com/appcircleio/appcircle-git-clone-component.git
-  commit: 6343567
+  commit: b981473
   inputs:
   - AC_GIT_URL: "$AC_GIT_URL"
   - AC_GIT_LFS: "false"
@@ -100,16 +100,17 @@ steps:
   outputs:
   - XCODE_DEVELOPER_DIR_PATH: "XCODE_DEVELOPER_DIR_PATH"
 - componentType: appcircle_cocoapods
-  componentVersion: "1.0.*"
+  componentVersion: "1.1.*"
   stepName: Cocoapods Install
   enabled: true
   onError: $exit
   webUrl: https://github.com/appcircleio/appcircle-cocoapods-component
   repoUrl: https://github.com/appcircleio/appcircle-cocoapods-component.git
-  commit: fa877ae
+  commit: 2c80939
   inputs:
   - AC_PROJECT_PATH: "$AC_PROJECT_PATH"
   - AC_REPOSITORY_DIR: "$AC_REPOSITORY_DIR"
+  - AC_COCOAPODS_VERSION: "$AC_COCOAPODS_VERSION"
 - componentType: appcircle_ios_build_version_increment
   componentVersion: 2.0.*
   stepName: Increment Build and Version Number

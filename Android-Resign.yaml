@@ -3,11 +3,11 @@ directories:
   - AC_OUTPUT_DIR
 steps:
   - componentType: appcircle_android_resign
-    componentVersion: 1.0.*
+    componentVersion: 1.1.*
     stepName: Android Re-Sign
     webUrl: 'https://github.com/appcircleio/appcircle-android-resign-component'
     repoUrl: 'https://github.com/appcircleio/appcircle-android-resign-component.git'
-    commit: 66c78fb
+    commit: e2f96cc
     enabled: true
     onError: $exit
     alwaysRun: false
